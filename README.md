@@ -40,3 +40,15 @@ Add this line (example):
 ```
 
 ✅ This proof must be visible in your browser screenshot submission.
+
+## Footer Requirement (Week 4 — Mini-Sprint)
+
+The site footer displays the site version, deployment date, and author, in the following exact format:
+Pravin Mishra Portfolio v1.0 — Deployed on 05 Wed 2026 — By Gift Nkechi Juwe
+
+### How the Date Is Generated
+
+The deployment date is generated automatically using JavaScript. A `<span id="deployDate">` placeholder sits in the footer HTML, and a script fills it in with the current date — formatted as `DD Mon YYYY` — every time the page loads.
+
+<!-- Footer placeholder -->
+<span id="deployDate"></span>
