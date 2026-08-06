@@ -1086,7 +1086,7 @@ section {
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 10px;
-  color: #888;
+  color: #4ade80;
   font-size: 15px;
 }
 .footer-bottom p:last-child {
